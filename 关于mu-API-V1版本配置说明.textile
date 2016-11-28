@@ -1,0 +1,14 @@
+目前manyuser版本已经支持SS-panel V3版本的API接口（V1版本API），配置文件新增如下内容
+PANEL_VERSION = 'V3' # V2 or V3. V2 not support API
+API_URL = 'http://domain/mu'
+API_PASS = 'mupass'
+NODE_ID = '1'
+CHECKTIME = 15
+SYNCTIME = 600
+
+PANEL_VERSION：前端版本，V2不记录流量信息，只更新数据库。V3记录流量信息。
+API_URL：改成主页地址加/mu，如http://www.123.com/mu
+API_PASS：和前端配置文件muKey配置一样的
+NODE_ID：前端节点ID
+CHECKTIME：检查用户时间间隔，单位s
+SYNCTIME：同步信息时间间隔，单位s（包括用户流量，服务器负载，在线人数）
